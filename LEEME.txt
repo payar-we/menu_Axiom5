@@ -1,0 +1,9 @@
+AXIOM MENU (Fabric 1.21.1)
+
+COMPILAR EN GITHUB
+1. Sube TODO el contenido de esta carpeta a un repositorio, incluida la carpeta .github
+2. Pestaña Actions > build > descarga "axiom-menu-jar"
+3. Usa el .jar que NO termina en -sources y ponlo en la carpeta mods
+
+SERVIDOR
+JUGAR conecta a axiomstufio.mcsh.gg (se cambia en SERVER, dentro de AxiomMenuScreen.java)
